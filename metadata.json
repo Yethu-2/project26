@@ -1,0 +1,7 @@
+{
+  "name": "DevPulse - Tech Blog & Podcast",
+  "description": "A high-end personal platform for developers and IT students featuring tech articles, podcast hosting, and AI-powered summaries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
